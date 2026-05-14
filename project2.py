@@ -10,16 +10,11 @@ while True:
 
     choice = int(input("Enter your choice: "))
 
-    # Exit condition
     if choice == 5:
         print("Calculator Closed")
         break
-
-    # Input numbers
     num1 = float(input("Enter first number: "))
     num2 = float(input("Enter second number: "))
-
-    # Operations
     if choice == 1:
         result = num1 + num2
         print("Addition =", result)
